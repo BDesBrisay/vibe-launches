@@ -1,6 +1,6 @@
 # Vibe Projects
 
-The public Vibe Projects directory links straight to the original Posture Bot and Nocturne Atlas apps. Asteria LCARS Classic and Activity Explorer have dedicated one-pagers. Each project has its own GitHub feedback form.
+The public Vibe Projects directory links straight to the original standalone apps, including Boxwork, Eclipsix and SaturnScript. Asteria LCARS Classic and Activity Explorer have dedicated one-pagers. Each project has its own GitHub feedback form.
 
 Run `npm ci` and `npm run build`. The build bundles the released Asteria LCARS Classic React package for the interactive console. GitHub Actions deploys the `dist` directory.
 

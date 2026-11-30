@@ -190,5 +190,107 @@
     "accent": "#f3a883",
     "dark": "#15182d",
     "layout": "cinema"
+  },
+  "boxwork": {
+    "name": "Boxwork",
+    "repo": "boxwork-studio",
+    "label": "AI workflow builder",
+    "audience": "People turning repeated writing and research tasks into reusable AI workflows",
+    "heading": "Build the handoff.",
+    "short": "Connect prompts and reusable steps into a workflow.",
+    "poster": "Build the handoff.",
+    "description": "Connect text, prompts, and outputs in a reusable workflow. Run it and inspect what each step produced.",
+    "cta": "Build a workflow",
+    "alt": "Boxwork’s workflow editor with connected steps.",
+    "feedback": {
+      "label": "Where did the workflow get stuck?",
+      "topics": [
+        "Creating or connecting steps",
+        "AI model or provider",
+        "Running a workflow",
+        "Saving or importing"
+      ],
+      "question": "Which steps did you connect, and what did you expect?",
+      "context": "Which browser and provider were you using? Keep API keys and private inputs out."
+    },
+    "post": "If you copy the answer from one prompt into the next, you already have a workflow. Boxwork gives each part its own box. Connect the steps, run them, and look at exactly what got handed from one to the next.\n\nTry it with a task you did twice this week. I’d like to know where the handoff gets awkward.",
+    "shortPost": "That prompt you keep pasting into another prompt? Give it a box. Boxwork lets you connect the steps, run them, and inspect each result.",
+    "bg": "#eaf1ee",
+    "ink": "#152724",
+    "accent": "#aee584",
+    "dark": "#18362d",
+    "layout": "workflow",
+    "url": "https://bdesbrisay.github.io/boxwork-studio/",
+    "secondary": "View source",
+    "secondaryUrl": "https://github.com/BDesBrisay/boxwork-studio",
+    "image": "boxwork"
+  },
+  "eclipsix": {
+    "name": "Eclipsix",
+    "repo": "eclipsix",
+    "label": "Daily drawing game",
+    "audience": "Friends who like small daily drawing challenges",
+    "heading": "What do you see?",
+    "short": "Make a picture from the same six shapes as a friend.",
+    "poster": "Six shapes. Your move.",
+    "description": "Arrange the day’s six shapes into a picture, then challenge a friend to see what they make with the same pieces.",
+    "cta": "Play today’s six",
+    "alt": "The six colored pieces on the Eclipsix drawing board.",
+    "feedback": {
+      "label": "What happened on your board?",
+      "topics": [
+        "Moving or rotating pieces",
+        "Sharing a challenge",
+        "Revealing both drawings",
+        "Today’s shapes"
+      ],
+      "question": "What did you try to make or share, and what happened?",
+      "context": "Which device and browser did you use?"
+    },
+    "post": "I wanted a drawing game you could send to someone who says they can’t draw. Eclipsix gives you six shapes. Move them around until you see something, then send the challenge to a friend.\n\nThe best bit is the reveal. You both started with the same pieces. How did you get a bird and they got a forklift?",
+    "shortPost": "Six pieces. Two people. One sees a bird, the other sees a forklift. Make your picture in Eclipsix and send the same shapes to a friend.",
+    "bg": "#f8efd7",
+    "ink": "#342834",
+    "accent": "#efac64",
+    "dark": "#38253f",
+    "layout": "shapes",
+    "url": "https://bdesbrisay.github.io/eclipsix/",
+    "secondary": "View source",
+    "secondaryUrl": "https://github.com/BDesBrisay/eclipsix",
+    "image": "eclipsix"
+  },
+  "saturnscript": {
+    "name": "SaturnScript",
+    "repo": "saturnscript",
+    "label": "Table read studio",
+    "audience": "Playwrights and actors rehearsing a scene together",
+    "heading": "Take it from the top.",
+    "short": "Bring a scene, pick a role, and read it together.",
+    "poster": "Take it from the top.",
+    "description": "Paste a scene, send the reading link to your cast, and pick a role to see your lines highlighted.",
+    "cta": "Start a table read",
+    "alt": "SaturnScript’s reader marks a character’s cue within a scene.",
+    "feedback": {
+      "label": "How did your table read go?",
+      "topics": [
+        "Script formatting",
+        "Sharing a reading link",
+        "Choosing a role",
+        "Lines and cues"
+      ],
+      "question": "Where did the reading flow work or break down?",
+      "context": "Which script format and device did you use? Leave out unpublished script text."
+    },
+    "post": "A table read has one job before anyone acts. Get everyone to the same scene and help them find their lines.\n\nIn SaturnScript you paste the scene, send a link, and each reader picks a part on their phone. Try the sample with someone across the table, then bring a page of your own.",
+    "shortPost": "One scene and a couple of phones are enough for a table read. Open SaturnScript, pick your parts, and take it from the top.",
+    "bg": "#f4e8d8",
+    "ink": "#352328",
+    "accent": "#eab998",
+    "dark": "#45232b",
+    "layout": "script",
+    "url": "https://bdesbrisay.github.io/saturnscript/",
+    "secondary": "View source",
+    "secondaryUrl": "https://github.com/BDesBrisay/saturnscript",
+    "image": "saturnscript"
   }
 }

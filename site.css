@@ -441,6 +441,41 @@ h1 {
   height: 2.3rem;
   box-shadow: 0 0 1.5rem #f8c79075;
 }
+
+.card-art.workflow,
+.card-art.shapes,
+.card-art.script { align-items: center; }
+.card-art.workflow {
+  gap: 1rem;
+  background-image: radial-gradient(#b0e08355 1px, transparent 1px);
+  background-size: 12px 12px;
+}
+.card-art.workflow i {
+  position: relative;
+  height: 1.4rem;
+  width: 1.45rem;
+  border: 2px solid var(--card-accent);
+  background: var(--card);
+  border-radius: .22rem;
+}
+.card-art.workflow i:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  width: 1rem;
+  border-top: 2px solid var(--card-accent);
+  left: calc(100% + 2px);
+  top: 42%;
+}
+.card-art.shapes { gap: .25rem; }
+.card-art.shapes i { width: 2.2rem; height: 2.2rem; transform: rotate(-13deg); }
+.card-art.shapes i:first-child { border-radius: 50%; background: #f4d276; }
+.card-art.shapes i:nth-child(2) { background: #e5a0bb; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.card-art.shapes i:last-child { background: #8fc7c7; border-radius: 50% 0 0 0; }
+.card-art.script { flex-direction: column; gap: .4rem; }
+.card-art.script i { height: .25rem; width: 3.8rem; border-radius: 1rem; }
+.card-art.script i:first-child { width: 1.7rem; background: #f3d7ad; }
+.card-art.script i:last-child { width: 2.8rem; }
+
 .card-copy {
   padding: 0.95rem;
 }

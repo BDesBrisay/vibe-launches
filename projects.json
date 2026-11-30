@@ -1,0 +1,194 @@
+{
+  "posture-bot": {
+    "name": "Posture Bot",
+    "repo": "posture-bot",
+    "label": "DESK UTILITY",
+    "audience": "People who spend hours at a desk",
+    "heading": "A little nudge to sit back up.",
+    "short": "Sit comfortably. Stay in frame.",
+    "poster": "A little nudge.",
+    "description": "Set a comfortable baseline in three seconds. When you drift for a few seconds, Posture Bot changes color to get your attention. Camera frames stay on your device.",
+    "cta": "Try Posture Bot",
+    "url": "https://bdesbrisay.github.io/posture-bot/",
+    "secondary": "Get the Mac app",
+    "secondaryUrl": "https://github.com/BDesBrisay/posture-bot/releases/latest/download/posture-bot-macos.zip",
+    "image": "posture-bot",
+    "alt": "Posture Bot’s camera-free demo showing the green posture indicator and session stats.",
+    "facts": [
+      [
+        "Start with the demo",
+        "See the indicator go from green to amber to red with simulated movement and the camera off."
+      ],
+      [
+        "Make it yours",
+        "Calibrate after moving your chair, adjust how long a drift should last, or float a small indicator on supported browsers."
+      ],
+      [
+        "Keep it local",
+        "The tracker runs on your device. Camera frames stay in memory, and stopping a session releases the webcam."
+      ]
+    ],
+    "feedback": {
+      "label": "How did it work at your desk?",
+      "topics": [
+        "Calibration and camera",
+        "Reminder timing",
+        "Floating or compact view",
+        "Mac or extension install"
+      ],
+      "question": "What did you notice while using it?",
+      "context": "Which browser or edition were you using?"
+    },
+    "post": "I wanted a posture reminder I could leave in the corner of my screen. Posture Bot learns where you’re sitting in three seconds, then changes color if you drift for a few seconds. The webcam feed stays on your device.\n\nThere’s a camera-free demo so you can see the nudge before committing to a session.",
+    "shortPost": "Posture Bot learns your sitting position in three seconds and gives a quiet nudge when you drift. Camera frames stay on your device. Try the camera-free demo.",
+    "bg": "#e8eedf",
+    "ink": "#183426",
+    "accent": "#adca88",
+    "dark": "#17392a",
+    "layout": "soft"
+  },
+  "activity-explorer": {
+    "name": "Activity Explorer for GitHub",
+    "repo": "github-activity-explorer",
+    "label": "BROWSER EXTENSION",
+    "audience": "People exploring public GitHub contribution histories",
+    "heading": "See the shape of a year on GitHub.",
+    "short": "A year of commits. A different angle.",
+    "poster": "A year in 3D.",
+    "description": "Orbit a year of GitHub contributions in 3D. Zoom into a week of activity, rank the busiest days, or switch back to a flat heatmap.",
+    "cta": "Get the extension",
+    "url": "https://github.com/BDesBrisay/github-activity-explorer/releases/latest",
+    "secondary": "Read the install guide",
+    "secondaryUrl": "https://github.com/BDesBrisay/github-activity-explorer#install-from-github",
+    "image": "activity-explorer",
+    "alt": "The extension showing green 3D contribution bars, a weekly timeline and selected-day details.",
+    "facts": [
+      [
+        "Explore the year",
+        "Tilt and rotate the contribution grid to see bursts of activity across the calendar."
+      ],
+      [
+        "Zoom into a week",
+        "Pick a week on the timeline to compare days, then select a day to inspect its details."
+      ],
+      [
+        "Install from Releases",
+        "Chrome uses Load unpacked. Firefox uses a temporary add-on. The install guide walks through both."
+      ]
+    ],
+    "feedback": {
+      "label": "What was hard to find?",
+      "topics": [
+        "Install or compatibility",
+        "Missing profile data",
+        "3D controls",
+        "Accessibility or flat view"
+      ],
+      "question": "What were you trying to find or do?",
+      "context": "Which browser and version were you using?"
+    },
+    "post": "A GitHub contribution grid can tell you whether a day was busy. Turn it into a 3D timeline and the shape of a whole year starts to stand out.\n\nActivity Explorer lets you orbit the calendar, drill into a week, and rank the busiest days. The extension and install steps are on GitHub for Chrome and Firefox.",
+    "shortPost": "What does a year of GitHub contributions look like from the side? Orbit it in 3D, zoom into a week, or rank the busiest days. The extension’s on GitHub.",
+    "bg": "#e2f1df",
+    "ink": "#132e2a",
+    "accent": "#78e99b",
+    "dark": "#092f2a",
+    "layout": "grid"
+  },
+  "asteria-lcars": {
+    "name": "Asteria LCARS Classic",
+    "repo": "asteria-lcars-classic",
+    "label": "REACT COMPONENT KIT",
+    "audience": "React developers building sci-fi and console interfaces",
+    "heading": "Build a control room in React.",
+    "short": "A working console, component by component.",
+    "poster": "Build the bridge.",
+    "description": "An independent Star Trek fan project with React controls, practical form components, and interactive instruments for building LCARS-inspired interfaces.",
+    "cta": "Explore the live kit",
+    "url": "https://bdesbrisay.github.io/asteria-lcars-classic/?station=kit",
+    "secondary": "View on npm",
+    "secondaryUrl": "https://www.npmjs.com/package/asteria-lcars-classic",
+    "image": "asteria-lcars",
+    "alt": "Asteria’s orange and lavender React kit showing workspace controls and editable source.",
+    "facts": [
+      [
+        "Try working controls",
+        "Edit fields, move through tabs and open overlays in the workspace settings example."
+      ],
+      [
+        "Build your own station",
+        "Use rails, meters and instruments to frame an interface shaped around the task at hand."
+      ],
+      [
+        "Take the source with you",
+        "Copy components from the shadcn registry or install the published npm package."
+      ]
+    ],
+    "feedback": {
+      "label": "What belongs on the next station?",
+      "topics": [
+        "React component or registry",
+        "Keyboard and accessibility",
+        "Theme and layout",
+        "Docs or examples"
+      ],
+      "question": "What are you building, and what component would help?",
+      "context": "Which package version, component, or example are you trying?"
+    },
+    "post": "Asteria turns the LCARS look into a set of working React components. The live kit has actual fields, tabs, overlays, and instruments you can click through before you install anything.\n\nIf you’ve ever wanted a settings page to feel like a station on a starship, start with the workspace settings example.",
+    "shortPost": "My favorite feature of Asteria LCARS Classic is that the controls actually work. A React kit for tabs, forms and instruments that make a settings page feel like a starship station.",
+    "bg": "#191527",
+    "ink": "#fff1e4",
+    "accent": "#ffab70",
+    "dark": "#211832",
+    "layout": "console"
+  },
+  "nocturne-atlas": {
+    "name": "Nocturne Atlas",
+    "repo": "nocturne-atlas",
+    "label": "INTERACTIVE SOUNDSCAPES",
+    "audience": "People who enjoy quiet interactive art and ambient sound",
+    "heading": "A night sky you can play.",
+    "short": "Three skies. A melody of your own.",
+    "poster": "Play the night.",
+    "description": "Visit three illustrated night landscapes. Start a browser-generated soundscape, tap the stars to add notes, and follow the field guide to the next sky.",
+    "cta": "Open the atlas",
+    "url": "https://bdesbrisay.github.io/nocturne-atlas/",
+    "secondary": "View source",
+    "secondaryUrl": "https://github.com/BDesBrisay/nocturne-atlas",
+    "image": "nocturne-atlas",
+    "alt": "The full moon above the Desert Moonrise landscape, with stars and three soundscape choices.",
+    "facts": [
+      [
+        "Desert Moonrise",
+        "An open canyon, a rising moon, and the first place to try adding notes to the night."
+      ],
+      [
+        "Polar Veil and Blue Hollow",
+        "Switch between the other two landscapes to explore different skies and sounds."
+      ],
+      [
+        "Take it offline",
+        "Save the single HTML file from GitHub. Its artwork and audio code are included."
+      ]
+    ],
+    "feedback": {
+      "label": "Which sky stayed with you?",
+      "topics": [
+        "An idea for a new sky",
+        "Sound and star notes",
+        "Controls or mobile layout",
+        "Field notes"
+      ],
+      "question": "Which landscape did you try, and what would you change?",
+      "context": "Was sound on? Which device were you on?"
+    },
+    "post": "Open Desert Moonrise, start the soundscape, then click a few stars. Each one adds a note to the landscape.\n\nNocturne Atlas has three skies to explore: Desert Moonrise, Polar Veil, and Blue Hollow. I’d love to know which one you’d stay in longest.",
+    "shortPost": "Open Nocturne Atlas, start the soundscape, and play the stars. Three skies to get lost in, starting with Desert Moonrise.",
+    "bg": "#17142c",
+    "ink": "#fff3e6",
+    "accent": "#f3a883",
+    "dark": "#15182d",
+    "layout": "cinema"
+  }
+}

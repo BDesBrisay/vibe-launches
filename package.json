@@ -1,0 +1,16 @@
+{
+  "name": "vibe-projects-launch-pages",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "python3 build.py && node scripts/bundle.mjs"
+  },
+  "dependencies": {
+    "asteria-lcars-classic": "https://github.com/BDesBrisay/asteria-lcars-classic/releases/download/npm-v0.8.2/asteria-lcars-classic-0.8.2.tgz",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

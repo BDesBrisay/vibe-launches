@@ -106,8 +106,8 @@
     "description": "An independent Star Trek fan project with React controls, practical form components, and interactive instruments for building LCARS-inspired interfaces.",
     "cta": "Explore the live kit",
     "url": "https://bdesbrisay.github.io/asteria-lcars-classic/?station=kit",
-    "secondary": "View on npm",
-    "secondaryUrl": "https://www.npmjs.com/package/asteria-lcars-classic",
+    "secondary": "Download the component package",
+    "secondaryUrl": "https://github.com/BDesBrisay/asteria-lcars-classic/releases/download/npm-v0.8.2/asteria-lcars-classic-0.8.2.tgz",
     "image": "asteria-lcars",
     "alt": "Asteria’s orange and lavender React kit showing workspace controls and editable source.",
     "facts": [

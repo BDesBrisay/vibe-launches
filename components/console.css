@@ -1,0 +1,44 @@
+.embedded-console {
+  min-width: 0;
+  padding: 14px;
+  background: #09060b;
+  border: 1px solid #493045;
+  box-shadow: 0 14px 50px #0008;
+}
+.embedded-console .lcars-classic-tabs {
+  margin: 12px 0;
+}
+.embedded-console .lcars-classic-strip {
+  margin-top: 12px;
+}
+.console-content {
+  padding: 15px;
+  display: grid;
+  align-content: start;
+  gap: 13px;
+  min-height: 272px;
+}
+.console-content .lcars-classic-button {
+  justify-self: start;
+}
+.console-content .lcars-classic-readout-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.console-content p {
+  margin: 0;
+}
+@media (max-width: 450px) {
+  .embedded-console {
+    padding: 8px;
+  }
+  .embedded-console .lcars-classic-register {
+    column-gap: 8px;
+  }
+  .embedded-console .lcars-classic-register-data strong {
+    font-size: 1.08rem;
+  }
+  .console-content {
+    padding: 10px;
+  }
+}

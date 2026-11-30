@@ -3,6 +3,7 @@ import json
 import re
 import shutil
 from pathlib import Path
+from sections import renderers
 
 root = Path(__file__).parent
 catalog = json.loads((root / 'projects.json').read_text())
@@ -22,7 +23,13 @@ def coffee(slug):
 def html_page(title, desc, slug, image, body):
     canonical = origin + (slug + '/' if slug else '')
     up = '../' if slug else ''
-    script = '<script defer src="../feedback.js"></script>' if slug else ''
+    scripts = {
+        'posture-bot': '<script defer src="../posture.js"></script>',
+        'activity-explorer': '<script defer src="../activity.js"></script>',
+        'asteria-lcars': '<link rel="stylesheet" href="console.css"><script defer src="console.js"></script>',
+        'nocturne-atlas': '<script defer src="../night.js"></script>',
+    }
+    script = '<script defer src="../feedback.js"></script>' + scripts[slug] if slug else ''
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{canonical}">
@@ -39,17 +46,10 @@ def project(slug,p):
     f = p['feedback']
     repo = f"https://github.com/BDesBrisay/{p['repo']}"
     options = ''.join(f'<option>{esc(t)}</option>' for t in f['topics'])
-    facts = ''.join(f'<article><h2>{esc(h)}</h2><p>{esc(d)}</p></article>' for h,d in p['facts'])
     body = f'''
 <div class="product {p['layout']}" style="{theme(p)}">
-<header class="top wrap"><a class="wordmark" href="../">Vibe Projects</a><nav aria-label="Page navigation"><a href="#features">Explore</a><a href="#feedback">Feedback</a></nav></header>
-<main><section class="hero wrap">
-<div class="intro"><p class="eyebrow">{p['label']}</p><p class="product-name">{esc(p['name'])}</p>
-<h1>{esc(p['heading'])}</h1><p class="lead">{esc(p['description'])}</p>
-<div class="actions"><a class="button" href="{esc(p['url'])}">{esc(p['cta'])}</a><a class="minor" href="{esc(p['secondaryUrl'])}">{esc(p['secondary'])}</a></div></div>
-<figure class="showcase"><img src="../assets/{p['image']}.webp" alt="{esc(p['alt'])}" fetchpriority="high"></figure>
-</section>
-<section class="feature-band" id="features"><div class="wrap features">{facts}</div></section>
+<header class="top wrap"><div class="project-lockup"><a href="../">Vibe Projects</a><span>{esc(p['name'])}</span></div><nav aria-label="Page navigation"><a href="#features">Explore</a><a href="#feedback">Feedback</a></nav></header>
+<main>{renderers[slug](p)}
 <section id="feedback" class="feedback wrap">
 <div class="feedback-copy"><p class="eyebrow">PRODUCT FEEDBACK</p><h2>{esc(f['label'])}</h2><p>Tell me what worked or where you got stuck. GitHub opens a prefilled public issue for you to review and submit.</p>{coffee(slug)}</div>
 <form data-project="{slug}" action="{repo}/issues/new">
@@ -65,7 +65,7 @@ def project(slug,p):
 
 shutil.rmtree(dist,ignore_errors=True)
 shutil.copytree(root / 'assets',dist / 'assets')
-for name in ['site.css','feedback.js']:
+for name in ['site.css', 'feedback.js', 'posture.js', 'activity.js', 'night.js']:
     shutil.copy2(root / name,dist / name)
 for slug,p in catalog.items():
     out=dist / slug
@@ -73,7 +73,7 @@ for slug,p in catalog.items():
     (out / 'index.html').write_text(project(slug,p),encoding='utf8')
 
 cards=''.join(f'''<a class="project-card" style="--card:{p['dark']};--card-accent:{p['accent']}" href="{slug}/">
-<img src="assets/{p['image']}.webp" alt="{esc(p['alt'])}"><div><div class="eyebrow">{p['label']}</div><h2>{esc(p['name'])}</h2><p>{esc(p['short'])}</p></div></a>''' for slug,p in catalog.items())
+<div class="card-art {p['layout']}" aria-hidden="true"><i></i><i></i><i></i></div><div class="card-copy"><div class="eyebrow">{p['label']}</div><h2>{esc(p['name'])}</h2><p>{esc(p['short'])}</p></div></a>''' for slug,p in catalog.items())
 (dist / 'index.html').write_text(html_page('Vibe Projects · Bryce DesBrisay','Four small apps, tools and experiments you can try today.','','nocturne-atlas',f'''
 <div class="directory"><header class="top wrap"><a class="wordmark" href="./">Vibe Projects</a><nav aria-label="Author links"><a href="https://bdesbrisay.github.io/projects/">Bryce DesBrisay</a></nav></header>
 <main class="wrap"><section class="index-intro"><h1>Vibe <em>Projects.</em></h1><p>Four things I built for the desk, the browser, the bridge, and a quiet night.</p></section>

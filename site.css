@@ -119,124 +119,6 @@ h1 {
   font-size: 0.92rem;
 }
 
-/* Posture Bot */
-.soft {
-  background: linear-gradient(145deg, #f8f8ec 0%, #eef0db 60%, #e4ead4);
-}
-.desk-hero {
-  display: grid;
-  grid-template-columns: 1.05fr 1fr;
-  align-items: center;
-  gap: clamp(2rem, 8vw, 7rem);
-  padding-block: clamp(3rem, 8vw, 7rem);
-}
-.desk-note h1 {
-  font:
-    400 clamp(3.5rem, 7.2vw, 7.15rem)/0.9 Georgia,
-    serif;
-  letter-spacing: -0.074em;
-}
-.desk-note .lead {
-  margin-block: 1.45rem 1.55rem;
-}
-.soft .button {
-  background: #17392a;
-  color: #fff;
-  border-radius: 2rem;
-}
-.posture-illustration {
-  --signal: #c0ed95;
-  position: relative;
-  isolation: isolate;
-  display: grid;
-  align-content: center;
-  justify-items: center;
-  min-height: clamp(19rem, 34vw, 30rem);
-  padding: 1.3rem;
-  color: #eef6e8;
-  background: radial-gradient(ellipse at 50% 35%, #3e684c, #153429 72%);
-  border: 1px solid #46664f;
-  border-radius: 16rem 16rem 1.35rem 1.35rem;
-  overflow: hidden;
-}
-.posture-illustration[data-posture='drift'] {
-  --signal: #ffd78a;
-  background: radial-gradient(ellipse at 50% 35%, #685538, #392d22 73%);
-}
-.posture-illustration[data-posture='nudge'] {
-  --signal: #ffb3a7;
-  background: radial-gradient(ellipse at 50% 35%, #71463e, #402824 73%);
-}
-.posture-rings {
-  position: absolute;
-  z-index: -1;
-  inset: 10% 5% 13%;
-  background: repeating-radial-gradient(
-    circle at center,
-    transparent 0 27px,
-    #e2f1dc32 28px 29px,
-    transparent 30px 52px
-  );
-  mask-image: radial-gradient(ellipse at center, #000 20%, transparent 75%);
-}
-.posture-status {
-  min-width: min(15rem, 100%);
-  display: grid;
-  justify-items: center;
-  gap: 0.4rem;
-  padding: 1.35rem 1rem;
-  background: #081c15ba;
-  border: 1px solid #f0f8ed45;
-  border-radius: 1.1rem;
-  box-shadow: 0 12px 32px #0d211d66;
-  text-align: center;
-}
-.signal-dot {
-  width: 0.85rem;
-  height: 0.85rem;
-  border-radius: 50%;
-  background: var(--signal);
-  box-shadow: 0 0 15px var(--signal);
-  margin-bottom: 0.25rem;
-}
-.posture-status strong {
-  font-size: clamp(1.2rem, 2.55vw, 2.1rem);
-  letter-spacing: -0.045em;
-  line-height: 1.06;
-}
-.posture-status small {
-  color: #e1e9dc;
-  font-size: 0.88rem;
-}
-.posture-illustration figcaption {
-  position: absolute;
-  inset: auto 1.25rem 1.1rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.45rem;
-  color: #e1e9dc;
-}
-.posture-illustration figcaption span {
-  font-size: 0.78rem;
-}
-.posture-illustration button {
-  color: #fff;
-  border-radius: 1rem;
-  padding: 0.38rem 0.75rem;
-  border: 1px solid #eef8ea66;
-  background: #081c158a;
-  font-size: 0.8rem;
-}
-.desk-details {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 2rem;
-  padding-block: 1.95rem;
-  border-block: 1px solid #4769484d;
-}
-
 /* GitHub Activity Explorer */
 .grid.product {
   background: #0a201e;
@@ -385,95 +267,16 @@ h1 {
   min-width: 0;
 }
 
-/* Nocturne Atlas */
-.cinema {
-  background: #181924;
-  color: #fff1df;
-  color-scheme: dark;
-}
-.night-hero {
-  position: relative;
-  isolation: isolate;
-  min-height: clamp(33rem, 55vw, 44rem);
-  display: grid;
-  align-content: center;
-  background: #252335;
-}
-.night-art,
-.night-light {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-}
-.night-art {
-  z-index: -2;
-}
-.night-light {
-  z-index: -1;
-  background:
-    linear-gradient(90deg, #0d111bf0 0%, #1518249c 37%, transparent 78%),
-    linear-gradient(0deg, #111522de, transparent 23%);
-}
-.night-copy {
-  padding-block: 3rem 7rem;
-}
-.night-copy h1 {
-  font:
-    italic 400 clamp(3.4rem, 7.4vw, 7.35rem)/0.86 Georgia,
-    serif;
-  letter-spacing: -0.073em;
-  max-width: 8.3ch;
-}
-.night-copy .lead {
-  margin-block: 1.45rem 1.5rem;
-  color: #fff1df;
-  max-width: 40ch;
-}
-.night-selector {
-  position: absolute;
-  inset: auto 0 1.1rem;
-  display: flex;
-  gap: 0.45rem;
-}
-.night-selector button {
-  border: 1px solid #f8e8d240;
-  border-radius: 0.25rem;
-  padding: 0.55rem 0.8rem;
-  color: #fff1df;
-  text-align: left;
-  background: #101520bb;
-}
-.night-selector button[aria-pressed='true'] {
-  border-color: #f5c2a0;
-  background: #30252bed;
-}
-.night-selector button strong {
-  display: block;
-  line-height: 1.25;
-}
-.night-selector button span {
-  font-size: 0.79rem;
-  color: #ede1d1;
-}
-.night-guide {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 2rem;
-  padding-block: 2rem;
-  border-bottom: 1px solid #f5c2a049;
-}
-.night-guide h2 {
-  color: #f5c2a0;
-}
+.feedback-heading { padding-top: 3rem; }
+.feedback-heading h1 { font-size: clamp(2.2rem, 6vw, 4.65rem); }
 
 /* Portfolio directory and shared feedback */
-:is(.desk-details, .activity-details, .asteria-details, .night-guide) h2 {
+:is(.activity-details, .asteria-details) h2 {
   font-size: 1.13rem;
   margin-bottom: 0.3rem;
   letter-spacing: -0.025em;
 }
-:is(.desk-details, .activity-details, .asteria-details, .night-guide) p,
+:is(.activity-details, .asteria-details) p,
 .feedback-copy p {
   line-height: 1.55;
 }
@@ -668,7 +471,6 @@ h1 {
   .wrap {
     width: calc(100% - 2rem);
   }
-  .desk-hero,
   .asteria-hero,
   .activity-head > div,
   .feedback {
@@ -678,25 +480,13 @@ h1 {
   .activity-head h1 {
     grid-row: auto;
   }
-  .desk-hero {
-    padding-block: 2.8rem 2rem;
-  }
   .activity-head > div {
     margin-bottom: 1.6rem;
   }
-  .desk-details,
   .activity-details,
-  .asteria-details,
-  .night-guide {
+  .asteria-details {
     grid-template-columns: 1fr;
     gap: 1.2rem;
-  }
-  .night-light {
-    background:
-      linear-gradient(90deg, #0d111bdc, #15182440), linear-gradient(0deg, #111522ef, transparent 38%);
-  }
-  .night-hero {
-    min-height: 36rem;
   }
 }
 @media (max-width: 470px) {
@@ -717,13 +507,6 @@ h1 {
     border: 0;
     padding-left: 0;
     font-size: 0.89rem;
-  }
-  .night-selector button {
-    padding: 0.5rem 0.38rem;
-    font-size: 0.82rem;
-  }
-  .night-selector button span {
-    font-size: 0.69rem;
   }
   .chart-head strong {
     font-size: 0.88rem;

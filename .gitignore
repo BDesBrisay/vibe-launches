@@ -3,3 +3,6 @@ dist/
 
 node_modules/
 __pycache__/
+
+# builtwright runs
+.builtwright/

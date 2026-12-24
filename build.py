@@ -25,10 +25,12 @@ def html_page(title, desc, slug, image, body):
     canonical = origin + (slug + '/' if slug else '')
     up = '../' * (1 + slug.count('/')) if slug else ''
     scripts = {
+        '': '<link rel="stylesheet" href="fleet.css"><script defer src="fleet.js"></script>',
         'activity-explorer': '<script defer src="../activity.js"></script>',
         'asteria-lcars': '<link rel="stylesheet" href="console.css"><script defer src="console.js"></script>',
     }
-    script = f'<script defer src="{up}feedback.js"></script>' + scripts.get(slug, '') if slug else ''
+    script = f'<script defer src="{up}feedback.js"></script>' if slug else ''
+    script += scripts.get(slug, '')
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{canonical}">
@@ -85,6 +87,8 @@ shutil.copytree(root / 'assets',dist / 'assets')
 for name in ['site.css', 'feedback.js', 'activity.js', 'redirect.js']:
     shutil.copy2(root / name,dist / name)
 for slug,p in catalog.items():
+    if 'feedback' not in p:
+        continue
     out=dist / slug
     out.mkdir()
     if slug in standalone:
@@ -95,10 +99,13 @@ for slug,p in catalog.items():
     else:
         (out / 'index.html').write_text(project(slug,p),encoding='utf8')
 
-cards=''.join(f'''<a class="project-card" style="--card:{p['dark']};--card-accent:{p['accent']}" href="{esc(p["url"]) if slug in standalone else slug + "/"}">
-<div class="card-art {p['layout']}" aria-hidden="true"><i></i><i></i><i></i></div><div class="card-copy"><div class="eyebrow">{p['label']}</div><h2>{esc(p['name'])}</h2><p>{esc(p['short'])}</p></div></a>''' for slug,p in catalog.items())
-(dist / 'index.html').write_text(html_page('Vibe Projects · Bryce DesBrisay','Independent apps, tools and games you can try today.','','nocturne-atlas',f'''
-<div class="directory"><header class="top wrap"><a class="wordmark" href="./">Vibe Projects</a><nav aria-label="Author links"><a href="https://bdesbrisay.github.io/projects/">Bryce DesBrisay</a></nav></header>
-<main class="wrap"><section class="index-intro"><h1>Vibe <em>Projects.</em></h1><p>Apps, tools and games I’ve built. Pick one and try it.</p></section>
-<div class="cards">{cards}</div></main><footer class="bottom wrap"><a href="https://bdesbrisay.github.io/projects/">Project archive</a><a href="https://github.com/BDesBrisay">GitHub</a></footer></div>
-'''),encoding='utf8')
+fleet = [{
+    'id': slug,
+    'href': p['url'] if slug in standalone else slug + '/',
+    'source': f"https://github.com/BDesBrisay/{p['repo']}",
+    **{key: p[key] for key in ['name', 'repo', 'label', 'short', 'description', 'cta', 'image']},
+} for slug,p in catalog.items()]
+# scripts/bundle.mjs renders the directory into the two placeholders.
+(dist / 'fleet.json').write_text(json.dumps(fleet),encoding='utf8')
+(dist / 'index.html').write_text(html_page('Vibe Projects · Bryce DesBrisay','Independent apps, tools and games you can try today.','','vibe-projects',
+    '<div id="fleet"><!--fleet--></div><!--fleet-data-->'),encoding='utf8')

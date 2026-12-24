@@ -3,14 +3,17 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "python3 build.py && node scripts/bundle.mjs"
+    "build": "python3 build.py && node scripts/bundle.mjs",
+    "dev": "npm run build && python3 scripts/serve.py"
   },
   "dependencies": {
-    "asteria-lcars-classic": "https://github.com/BDesBrisay/asteria-lcars-classic/releases/download/npm-v0.8.2/asteria-lcars-classic-0.8.2.tgz",
+    "asteria-lcars-classic": "0.8.4",
     "react": "19.2.0",
     "react-dom": "19.2.0"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "builtwright": "^0.2.0",
     "esbuild": "0.28.2"
   }
 }

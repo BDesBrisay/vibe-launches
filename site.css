@@ -270,7 +270,7 @@ h1 {
 .feedback-heading { padding-top: 3rem; }
 .feedback-heading h1 { font-size: clamp(2.2rem, 6vw, 4.65rem); }
 
-/* Portfolio directory and shared feedback */
+/* Shared feedback */
 :is(.activity-details, .asteria-details) h2 {
   font-size: 1.13rem;
   margin-bottom: 0.3rem;
@@ -333,174 +333,12 @@ h1 {
 .coffee {
   margin-top: 1rem;
 }
-.directory {
-  background: #171922;
-  color: #f9eee1;
-  min-height: 100vh;
-}
-.index-intro {
-  padding: clamp(3rem, 7vw, 5.6rem) 0 2.1rem;
-}
-.index-intro h1 {
-  font:
-    400 clamp(3.7rem, 9vw, 8rem)/0.92 Georgia,
-    serif;
-  letter-spacing: -0.072em;
-}
-.index-intro h1 em {
-  color: #edb39e;
-}
-.index-intro p {
-  margin-top: 0.9rem;
-  color: #eadbd1;
-  font-size: 1.13rem;
-}
-.cards {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1rem;
-  margin-bottom: 3rem;
-}
-.project-card {
-  color: #fff6e8;
-  text-decoration: none;
-  background: var(--card);
-  border: 1px solid #fff3;
-  border-radius: 0.45rem;
-  overflow: hidden;
-}
-.project-card:hover {
-  border-color: var(--card-accent);
-}
-.card-art {
-  height: 7.5rem;
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-  gap: 0.4rem;
-  background: color-mix(in srgb, var(--card) 82%, var(--card-accent));
-}
-.card-art i {
-  background: var(--card-accent);
-  display: block;
-}
-.card-art.soft {
-  align-items: center;
-}
-.card-art.soft i {
-  position: absolute;
-  width: 3.5rem;
-  height: 3.5rem;
-  border: 1px solid var(--card-accent);
-  border-radius: 50%;
-  background: transparent;
-}
-.card-art.soft i:nth-child(2) {
-  transform: scale(0.57);
-}
-.card-art.soft i:nth-child(3) {
-  transform: scale(0.22);
-  background: var(--card-accent);
-}
-.card-art.grid i {
-  width: 1.25rem;
-  height: 2.5rem;
-  transform: skewY(-12deg);
-  margin-bottom: 2rem;
-}
-.card-art.grid i:nth-child(2) {
-  height: 3.6rem;
-}
-.card-art.grid i:nth-child(3) {
-  height: 1.7rem;
-}
-.card-art.console {
-  align-items: center;
-}
-.card-art.console i {
-  width: 1.7rem;
-  height: 0.57rem;
-  border-radius: 0.3rem;
-}
-.card-art.console i:nth-child(2) {
-  background: #bba1ff;
-}
-.card-art.console i:nth-child(3) {
-  background: #8da9f4;
-}
-.card-art.cinema {
-  align-items: center;
-}
-.card-art.cinema i {
-  width: 0.24rem;
-  height: 0.24rem;
-  border-radius: 50%;
-}
-.card-art.cinema i:nth-child(2) {
-  width: 2.3rem;
-  height: 2.3rem;
-  box-shadow: 0 0 1.5rem #f8c79075;
-}
-
-.card-art.workflow,
-.card-art.shapes,
-.card-art.script { align-items: center; }
-.card-art.workflow {
-  gap: 1rem;
-  background-image: radial-gradient(#b0e08355 1px, transparent 1px);
-  background-size: 12px 12px;
-}
-.card-art.workflow i {
-  position: relative;
-  height: 1.4rem;
-  width: 1.45rem;
-  border: 2px solid var(--card-accent);
-  background: var(--card);
-  border-radius: .22rem;
-}
-.card-art.workflow i:not(:last-child)::after {
-  content: '';
-  position: absolute;
-  width: 1rem;
-  border-top: 2px solid var(--card-accent);
-  left: calc(100% + 2px);
-  top: 42%;
-}
-.card-art.shapes { gap: .25rem; }
-.card-art.shapes i { width: 2.2rem; height: 2.2rem; transform: rotate(-13deg); }
-.card-art.shapes i:first-child { border-radius: 50%; background: #f4d276; }
-.card-art.shapes i:nth-child(2) { background: #e5a0bb; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
-.card-art.shapes i:last-child { background: #8fc7c7; border-radius: 50% 0 0 0; }
-.card-art.script { flex-direction: column; gap: .4rem; }
-.card-art.script i { height: .25rem; width: 3.8rem; border-radius: 1rem; }
-.card-art.script i:first-child { width: 1.7rem; background: #f3d7ad; }
-.card-art.script i:last-child { width: 2.8rem; }
-
-.card-copy {
-  padding: 0.95rem;
-}
 .eyebrow {
   font:
     700 0.72rem/1.45 ui-monospace,
     monospace;
   letter-spacing: 0.08em;
   margin-bottom: 0.55rem;
-  color: var(--card-accent);
-}
-.project-card h2 {
-  font-size: 1.22rem;
-  line-height: 1.14;
-  letter-spacing: -0.035em;
-  text-wrap: balance;
-}
-.project-card p {
-  margin-top: 0.45rem;
-  line-height: 1.32;
-}
-@media (max-width: 925px) {
-  .cards {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
 }
 @media (max-width: 710px) {
   .wrap {
@@ -525,9 +363,6 @@ h1 {
   }
 }
 @media (max-width: 470px) {
-  .cards {
-    grid-template-columns: 1fr;
-  }
   .top {
     align-items: start;
   }

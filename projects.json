@@ -1,4 +1,14 @@
 {
+  "builtwright": {
+    "name": "BuiltWright",
+    "repo": "builtwright",
+    "label": "Developer tool",
+    "short": "Browser tests for AI-written code.",
+    "description": "Keeps a product spec, a work log and browser tests in your repo. Any coding agent can pick up the project, and every change is tested in a real browser.",
+    "cta": "See how it works",
+    "url": "https://bdesbrisay.github.io/builtwright/",
+    "image": "builtwright"
+  },
   "posture-bot": {
     "name": "Posture Bot",
     "repo": "posture-bot",
@@ -47,54 +57,6 @@
     "dark": "#17392a",
     "layout": "soft"
   },
-  "activity-explorer": {
-    "name": "Activity Explorer for GitHub",
-    "repo": "github-activity-explorer",
-    "label": "BROWSER EXTENSION",
-    "audience": "People exploring public GitHub contribution histories",
-    "heading": "See the shape of a year on GitHub.",
-    "short": "A year of commits. A different angle.",
-    "poster": "A year in 3D.",
-    "description": "Orbit a year of GitHub contributions in 3D. Zoom into a week of activity, rank the busiest days, or switch back to a flat heatmap.",
-    "cta": "Get the extension",
-    "url": "https://github.com/BDesBrisay/github-activity-explorer/releases/latest",
-    "secondary": "Read the install guide",
-    "secondaryUrl": "https://github.com/BDesBrisay/github-activity-explorer#install-from-github",
-    "image": "activity-explorer",
-    "alt": "The extension showing green 3D contribution bars, a weekly timeline and selected-day details.",
-    "facts": [
-      [
-        "Explore the year",
-        "Tilt and rotate the contribution grid to see bursts of activity across the calendar."
-      ],
-      [
-        "Zoom into a week",
-        "Pick a week on the timeline to compare days, then select a day to inspect its details."
-      ],
-      [
-        "Install from Releases",
-        "Chrome uses Load unpacked. Firefox uses a temporary add-on. The install guide walks through both."
-      ]
-    ],
-    "feedback": {
-      "label": "What was hard to find?",
-      "topics": [
-        "Install or compatibility",
-        "Missing profile data",
-        "3D controls",
-        "Accessibility or flat view"
-      ],
-      "question": "What were you trying to find or do?",
-      "context": "Which browser and version were you using?"
-    },
-    "post": "A GitHub contribution grid can tell you whether a day was busy. Turn it into a 3D timeline and the shape of a whole year starts to stand out.\n\nActivity Explorer lets you orbit the calendar, drill into a week, and rank the busiest days. The extension and install steps are on GitHub for Chrome and Firefox.",
-    "shortPost": "What does a year of GitHub contributions look like from the side? Orbit it in 3D, zoom into a week, or rank the busiest days. The extension’s on GitHub.",
-    "bg": "#e2f1df",
-    "ink": "#132e2a",
-    "accent": "#78e99b",
-    "dark": "#092f2a",
-    "layout": "grid"
-  },
   "asteria-lcars": {
     "name": "Asteria LCARS Classic",
     "repo": "asteria-lcars-classic",
@@ -107,7 +69,7 @@
     "cta": "Explore the live kit",
     "url": "https://bdesbrisay.github.io/asteria-lcars-classic/?station=kit",
     "secondary": "Download the component package",
-    "secondaryUrl": "https://github.com/BDesBrisay/asteria-lcars-classic/releases/download/npm-v0.8.2/asteria-lcars-classic-0.8.2.tgz",
+    "secondaryUrl": "https://github.com/BDesBrisay/asteria-lcars-classic/releases/download/npm-v0.8.4/asteria-lcars-classic-0.8.4.tgz",
     "image": "asteria-lcars",
     "alt": "Asteria’s orange and lavender React kit showing workspace controls and editable source.",
     "facts": [
@@ -191,6 +153,74 @@
     "dark": "#15182d",
     "layout": "cinema"
   },
+  "activity-explorer": {
+    "name": "Activity Explorer for GitHub",
+    "repo": "github-activity-explorer",
+    "label": "BROWSER EXTENSION",
+    "audience": "People exploring public GitHub contribution histories",
+    "heading": "See the shape of a year on GitHub.",
+    "short": "A year of commits. A different angle.",
+    "poster": "A year in 3D.",
+    "description": "Orbit a year of GitHub contributions in 3D. Zoom into a week of activity, rank the busiest days, or switch back to a flat heatmap.",
+    "cta": "Get the extension",
+    "url": "https://github.com/BDesBrisay/github-activity-explorer/releases/latest",
+    "secondary": "Read the install guide",
+    "secondaryUrl": "https://github.com/BDesBrisay/github-activity-explorer#install-from-github",
+    "image": "activity-explorer",
+    "alt": "The extension showing green 3D contribution bars, a weekly timeline and selected-day details.",
+    "facts": [
+      [
+        "Explore the year",
+        "Tilt and rotate the contribution grid to see bursts of activity across the calendar."
+      ],
+      [
+        "Zoom into a week",
+        "Pick a week on the timeline to compare days, then select a day to inspect its details."
+      ],
+      [
+        "Install from Releases",
+        "Chrome uses Load unpacked. Firefox uses a temporary add-on. The install guide walks through both."
+      ]
+    ],
+    "feedback": {
+      "label": "What was hard to find?",
+      "topics": [
+        "Install or compatibility",
+        "Missing profile data",
+        "3D controls",
+        "Accessibility or flat view"
+      ],
+      "question": "What were you trying to find or do?",
+      "context": "Which browser and version were you using?"
+    },
+    "post": "A GitHub contribution grid can tell you whether a day was busy. Turn it into a 3D timeline and the shape of a whole year starts to stand out.\n\nActivity Explorer lets you orbit the calendar, drill into a week, and rank the busiest days. The extension and install steps are on GitHub for Chrome and Firefox.",
+    "shortPost": "What does a year of GitHub contributions look like from the side? Orbit it in 3D, zoom into a week, or rank the busiest days. The extension’s on GitHub.",
+    "bg": "#e2f1df",
+    "ink": "#132e2a",
+    "accent": "#78e99b",
+    "dark": "#092f2a",
+    "layout": "grid"
+  },
+  "meltform": {
+    "name": "MELTFORM",
+    "repo": "meltform",
+    "label": "ASCII lava lamp",
+    "short": "A lava lamp made of punctuation.",
+    "description": "Mix glass shapes, palettes and fluids, then drag through the wax to send the characters flying. Save it as a wallpaper or copy the ASCII.",
+    "cta": "Stir the lava",
+    "url": "https://bdesbrisay.github.io/meltform/",
+    "image": "meltform"
+  },
+  "deepmere": {
+    "name": "Deepmere",
+    "repo": "deepmere",
+    "label": "3D adventure game",
+    "short": "Relight the lamp of a lost underground city.",
+    "description": "A 3D take on the classic text adventure. Look around each scene, steer with a compass dial, and find five treasures beneath a mountain lake.",
+    "cta": "Begin the descent",
+    "url": "https://bdesbrisay.github.io/deepmere/",
+    "image": "deepmere"
+  },
   "boxwork": {
     "name": "Boxwork",
     "repo": "boxwork-studio",
@@ -224,73 +254,5 @@
     "secondary": "View source",
     "secondaryUrl": "https://github.com/BDesBrisay/boxwork-studio",
     "image": "boxwork"
-  },
-  "eclipsix": {
-    "name": "Eclipsix",
-    "repo": "eclipsix",
-    "label": "Daily drawing game",
-    "audience": "Friends who like small daily drawing challenges",
-    "heading": "What do you see?",
-    "short": "Make a picture from the same six shapes as a friend.",
-    "poster": "Six shapes. Your move.",
-    "description": "Arrange the day’s six shapes into a picture, then challenge a friend to see what they make with the same pieces.",
-    "cta": "Play today’s six",
-    "alt": "The six colored pieces on the Eclipsix drawing board.",
-    "feedback": {
-      "label": "What happened on your board?",
-      "topics": [
-        "Moving or rotating pieces",
-        "Sharing a challenge",
-        "Revealing both drawings",
-        "Today’s shapes"
-      ],
-      "question": "What did you try to make or share, and what happened?",
-      "context": "Which device and browser did you use?"
-    },
-    "post": "I wanted a drawing game you could send to someone who says they can’t draw. Eclipsix gives you six shapes. Move them around until you see something, then send the challenge to a friend.\n\nThe best bit is the reveal. You both started with the same pieces. How did you get a bird and they got a forklift?",
-    "shortPost": "Six pieces. Two people. One sees a bird, the other sees a forklift. Make your picture in Eclipsix and send the same shapes to a friend.",
-    "bg": "#f8efd7",
-    "ink": "#342834",
-    "accent": "#efac64",
-    "dark": "#38253f",
-    "layout": "shapes",
-    "url": "https://bdesbrisay.github.io/eclipsix/",
-    "secondary": "View source",
-    "secondaryUrl": "https://github.com/BDesBrisay/eclipsix",
-    "image": "eclipsix"
-  },
-  "saturnscript": {
-    "name": "SaturnScript",
-    "repo": "saturnscript",
-    "label": "Table read studio",
-    "audience": "Playwrights and actors rehearsing a scene together",
-    "heading": "Take it from the top.",
-    "short": "Bring a scene, pick a role, and read it together.",
-    "poster": "Take it from the top.",
-    "description": "Paste a scene, send the reading link to your cast, and pick a role to see your lines highlighted.",
-    "cta": "Start a table read",
-    "alt": "SaturnScript’s reader marks a character’s cue within a scene.",
-    "feedback": {
-      "label": "How did your table read go?",
-      "topics": [
-        "Script formatting",
-        "Sharing a reading link",
-        "Choosing a role",
-        "Lines and cues"
-      ],
-      "question": "Where did the reading flow work or break down?",
-      "context": "Which script format and device did you use? Leave out unpublished script text."
-    },
-    "post": "A table read has one job before anyone acts. Get everyone to the same scene and help them find their lines.\n\nIn SaturnScript you paste the scene, send a link, and each reader picks a part on their phone. Try the sample with someone across the table, then bring a page of your own.",
-    "shortPost": "One scene and a couple of phones are enough for a table read. Open SaturnScript, pick your parts, and take it from the top.",
-    "bg": "#f4e8d8",
-    "ink": "#352328",
-    "accent": "#eab998",
-    "dark": "#45232b",
-    "layout": "script",
-    "url": "https://bdesbrisay.github.io/saturnscript/",
-    "secondary": "View source",
-    "secondaryUrl": "https://github.com/BDesBrisay/saturnscript",
-    "image": "saturnscript"
   }
 }
